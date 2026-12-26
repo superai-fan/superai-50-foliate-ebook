@@ -1,0 +1,146 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #0f172a;
+    font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom clean scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Reader typography prose styling */
+.ebook-prose h1,
+.ebook-prose h2,
+.ebook-prose h3,
+.ebook-prose h4 {
+  color: #0f172a;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-top: 1.4em;
+  margin-bottom: 0.7em;
+  text-indent: 0 !important;
+}
+
+.ebook-prose h1 {
+  font-size: 1.45em;
+}
+
+.ebook-prose h2 {
+  font-size: 1.25em;
+}
+
+.ebook-prose h3 {
+  font-size: 1.1em;
+}
+
+.ebook-prose p {
+  margin-top: 0;
+  margin-bottom: var(--reader-para-gap, 14px);
+  text-indent: var(--reader-indent, 2em);
+  text-align: justify;
+  word-break: break-word;
+}
+
+.ebook-prose blockquote {
+  margin: 1.1em 0;
+  padding: 0.65em 1em;
+  border-left: 3px solid #0f172a;
+  background-color: rgba(15, 23, 42, 0.03);
+  color: #475569;
+  text-indent: 0 !important;
+}
+
+.ebook-prose blockquote p {
+  text-indent: 0 !important;
+  margin-bottom: 0.4em;
+}
+
+.ebook-prose ul,
+.ebook-prose ol {
+  margin: 0.8em 0 1em 1.5em;
+  padding: 0;
+}
+
+.ebook-prose ul {
+  list-style-type: disc;
+}
+
+.ebook-prose ol {
+  list-style-type: decimal;
+}
+
+.ebook-prose li {
+  margin-bottom: 0.35em;
+  text-indent: 0 !important;
+}
+
+.ebook-prose img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1.2em auto;
+  border-radius: 6px;
+}
+
+.ebook-prose pre {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 0.9em 1em;
+  overflow-x: auto;
+  font-size: 0.88em;
+  line-height: 1.55;
+  text-indent: 0 !important;
+  margin: 1em 0;
+}
+
+.ebook-prose code {
+  background-color: #f1f5f9;
+  padding: 0.12em 0.35em;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+.ebook-prose pre code {
+  background-color: transparent;
+  padding: 0;
+}
+
+.ebook-prose hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 1.6em 0;
+}
+
+.ebook-search-mark {
+  background-color: #fef08a;
+  color: #0f172a;
+  padding: 0 2px;
+  border-radius: 2px;
+}

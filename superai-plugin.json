@@ -1,0 +1,29 @@
+{
+  "id": "superai-50",
+  "slug": "foliate-ebook",
+  "name_en": "SuperAI EbookCraft Studio",
+  "name_zh": "SuperAI 电子书工坊",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ebook",
+    "epub",
+    "reading",
+    "annotations",
+    "conversion",
+    "电子书",
+    "排版阅读",
+    "格式转换"
+  ],
+  "summary_en": "Clean EPUB, MOBI, TXT, and CBZ e-book reader, typography studio, and structured annotation exporter.",
+  "summary_zh": "支持 EPUB/TXT/MOBI/CBZ 电子书精排阅读、高亮批注与格式转换的离线工坊。",
+  "homepage": "https://superai.fan/plugins/foliate-ebook",
+  "repository": "https://github.com/superai-fan/superai-50-foliate-ebook",
+  "zero_trust_verified": true
+}
